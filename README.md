@@ -2,7 +2,7 @@
 
 **AI-Assisted Legal Navigation for Every Citizen**
 
-Live Demo: [nyaayasaathi.vercel.app](https://nyaayasaathi.vercel.app) | Repository: [github.com/arshbibhaw/Nyaya-Saathi](https://github.com/arshbibhaw/Nyaya-Saathi)
+Live Demo: [nyaayasaathi.vercel.app](https://nyaayasaathi.vercel.app) | Repository: [github.com/Dhruv-Patel-2007/Nyaya_Saathi](https://github.com/Dhruv-Patel-2007/Nyaya_Saathi)
 
 ---
 
